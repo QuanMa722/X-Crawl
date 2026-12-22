@@ -1,0 +1,19 @@
+# Browser login state and local browser data
+edge-profile/
+
+# Collected metadata and downloaded media
+captures/
+
+# Local test input and environment files
+test
+.env
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+venv/
+
+# Incomplete downloads
+*.part
